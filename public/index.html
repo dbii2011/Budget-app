@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Logiciel Budget</title>
+</head>
+<body>
+    <h1>Tableau de Bord Budget</h1>
+    
+    <h2 id="total-view">Solde : <span id="total">0</span>€</h2>
+
+    <form id="budgetForm">
+        <input type="text" id="titre" placeholder="Titre" required>
+        <input type="number" id="montant" placeholder="Montant" required>
+        <select id="type">
+            <option value="depense">Dépense (-)</option>
+            <option value="revenu">Revenu (+)</option>
+        </select>
+        <button type="submit">Enregistrer</button>
+    </form>
+
+    <hr>
+    <div>
+        <button onclick="charger('tous')">Tous</button>
+        <button onclick="charger('depense')">Dépenses uniquement</button>
+        <button onclick="charger('revenu')">Revenus uniquement</button>
+    </div>
+
+    <div id="liste"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
